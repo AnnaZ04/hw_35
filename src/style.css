@@ -1,0 +1,16 @@
+@font-face {
+  font-family: 'Open Sans';
+  src: url('./fonts/OpenSans-Italic-VariableFont_wdth,wght.ttf');
+  font-style: italic;
+  font-weight: 100 900; 
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+
+img {
+  width: 200px;
+  height: auto;
+  margin-top: 20px;
+}
